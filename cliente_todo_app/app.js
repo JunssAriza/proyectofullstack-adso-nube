@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8001/tareas";
+const API_URL = "https://api-adso-grupo-x-juan-ariza.onrender.com/tareas";
 
 // Elementos del DOM
 const formTarea = document.getElementById("form-tarea");
